@@ -31,8 +31,8 @@ O objetivo principal é demonstrar os conceitos fundamentais da criação de uma
 
 2.  **Clonando o repositório:**
     ```bash
-    git clone <URL_DO_SEU_REPOSITORIO>
-    cd <NOME_DA_PASTA_DO_PROJETO>
+    git clone https://github.com/DouglasFernan/atividade_spring_02
+    entre na pasta do projeto
     ```
 
 3.  **Executando a aplicação:**
